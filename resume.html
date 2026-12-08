@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume builder | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/resume.css">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app"><nav class="sidebar" aria-label="Main"></nav><div>
+<header class="topbar"><h1>Resume builder</h1></header>
+<main class="content">
+<div class="builder">
+<form class="builder-form card" id="form">
+  <div class="row"><button class="btn btn--primary" id="save" disabled>Save resume</button><button type="button" class="btn btn--secondary" id="pdf" disabled>Download PDF</button><button type="button" class="btn" id="print">Print</button></div>
+  <label class="field">Resume title<input class="input" name="title" required></label>
+  <h2>Personal info</h2>
+  <label class="field">Full name<input class="input" name="name"></label>
+  <label class="field">Headline<input class="input" name="headline"></label>
+  <label class="field">Email<input class="input" name="email" type="email"></label>
+  <label class="field">Phone<input class="input" name="phone"></label>
+  <label class="field">Location<input class="input" name="location"></label>
+  <label class="field">Links<input class="input" name="links"></label>
+  <label class="field">Summary<textarea class="input" name="summary"></textarea></label>
+  <div class="section-block" id="lists"></div>
+  <label class="field">Skills (press Enter to add)<input class="input" id="skill"></label>
+  <div class="tags" id="tags"></div>
+</form>
+<div class="preview-pane" id="pane"><article class="sheet" id="sheet"></article></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.14.0/dist/html2pdf.bundle.min.js"></script>
+</main></div></div>
+<script type="module" src="js/resumeBuilder.js"></script>
+</body></html>

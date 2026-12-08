@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profile | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app">
+<nav class="sidebar" aria-label="Main"></nav>
+<div>
+<header class="topbar"><h1>Profile</h1></header>
+<main class="content">
+<section class="card" data-reveal>
+  <div class="row" style="justify-content:flex-start">
+    <img class="avatar avatar--lg" id="photo" alt="Profile photo">
+    <label class="field">Photo (JPG, PNG or WebP, up to 2 MB)<input class="input" id="upload" type="file" accept="image/jpeg,image/png,image/webp"></label>
+  </div>
+</section>
+<form class="card" id="profile-form" data-reveal>
+  <div class="grid">
+    <label class="field">Full name<input class="input" name="full_name" autocomplete="name"></label>
+    <label class="field">Contact email<input class="input" name="email" type="email"></label>
+    <label class="field">Contact phone<input class="input" name="phone" type="tel"></label>
+    <label class="field">Target role<input class="input" name="target_role"></label>
+  </div>
+  <p>Contact changes don’t change how you sign in.</p>
+  <button class="btn btn--primary" disabled>Save profile</button>
+</form>
+<h2>Saved resumes</h2>
+<section class="grid" id="resumes"></section>
+</main></div></div>
+<script type="module" src="js/profile.js"></script>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interview practice | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/interview.css">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app"><nav class="sidebar" aria-label="Main"></nav><div>
+<header class="topbar"><h1>Interview practice</h1></header>
+<main class="content">
+<div class="arena">
+<form class="card" id="setup"><div class="grid">
+  <label class="field">Target role<input class="input" name="role" minlength="2" maxlength="80" required></label>
+  <label class="field">Difficulty<select class="input" name="difficulty"><option>Junior</option><option selected>Mid</option><option>Senior</option></select></label>
+  <label class="field">Mode<select class="input" name="mode"><option value="mcq">MCQ Quiz</option><option value="interview">Mock Interview Q&amp;A</option></select></label>
+</div><p></p><button class="btn btn--primary">Start</button></form>
+<section class="arena" id="stage" aria-live="polite"></section>
+</div>
+</main></div></div>
+<script type="module" src="js/aiQuiz.js"></script>
+</body></html>

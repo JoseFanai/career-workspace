@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app">
+<nav class="sidebar" aria-label="Main"></nav>
+<div>
+<header class="topbar"><h1>Dashboard</h1></header>
+<main class="content">
+<section class="grid">
+  <article class="card" data-tilt data-reveal>Saved resumes<span class="stat-value" id="stat-resumes">–</span></article>
+  <article class="card" data-tilt data-reveal>Active applications<span class="stat-value" id="stat-active">–</span></article>
+  <article class="card" data-tilt data-reveal>Average quiz score<span class="stat-value" id="stat-score">–</span></article>
+</section>
+<section class="grid">
+  <article class="card" data-reveal><div class="row"><h2>Recent resumes</h2><a class="btn btn--primary" href="resume.html">New resume</a></div><div id="recent"></div></article>
+  <article class="card" data-reveal><div class="row"><h2>Upcoming interviews</h2><a class="btn" href="kanban.html">Open board</a></div><div id="interviews"></div></article>
+</section>
+</main></div></div>
+<script type="module" src="js/dashboard.js"></script>
+</body></html>

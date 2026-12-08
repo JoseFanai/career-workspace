@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+<main class="auth" id="auth">
+  <section class="auth-art" aria-hidden="true">
+    <div class="deck"><div>Offer</div><div>Interview</div><div>Applied</div></div>
+    <h2>Every application, one deck.</h2>
+  </section>
+  <section class="auth-panel"><div class="auth-card">
+    <h1>CareerDeck</h1>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-form="email-form">Email</button>
+      <button class="tab" role="tab" aria-selected="false" data-form="phone-form">Phone</button>
+    </div>
+    <form class="auth-form" id="email-form">
+      <label class="field">Email<input class="input" name="email" type="email" autocomplete="email" required></label>
+      <label class="field">Password<input class="input" name="password" type="password" minlength="8" autocomplete="current-password" required></label>
+      <button class="btn btn--primary" value="signin">Sign in</button>
+      <button class="btn" value="signup">Create account</button>
+    </form>
+    <form class="auth-form" id="phone-form" hidden>
+      <label class="field">Phone with country code<input class="input" name="phone" type="tel" placeholder="+14155550123" autocomplete="tel" required></label>
+      <label class="field" id="otp-field" hidden>6-digit code<input class="input" name="token" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label>
+      <button class="btn btn--primary">Send code</button>
+    </form>
+  </div></section>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body></html>

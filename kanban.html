@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job board | CareerDeck</title>
+<link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/kanban.css">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app"><nav class="sidebar" aria-label="Main"></nav><div>
+<header class="topbar"><h1>Job board</h1></header>
+<main class="content">
+<div><button class="btn btn--primary" id="add">Add card</button></div>
+<section class="board" id="board"></section>
+<dialog class="modal" id="modal"><form id="card-form">
+  <h2>New card</h2>
+  <label class="field">Role or task<input class="input" name="title" required></label>
+  <label class="field">Company<input class="input" name="company"></label>
+  <label class="field">Column<select class="input" name="status"><option value="todo">To Apply</option><option value="applied">Applied</option><option value="interview">Interview</option><option value="offer">Offer</option></select></label>
+  <div class="row"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn btn--primary">Add card</button></div>
+</form></dialog>
+</main></div></div>
+<script type="module" src="js/kanban.js"></script>
+</body></html>
